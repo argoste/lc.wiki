@@ -1,1 +1,1 @@
-Welcome to the lc wiki!
+Queste pagine danno la possibilità di raccontare Lorenzo Carlesso.
