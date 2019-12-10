@@ -1,0 +1,1 @@
+Mio fratello Lorenzo nacque l'11 giugno del 1994. Con il suo arrivo eravamo in sei: papà Francesco 
